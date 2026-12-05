@@ -42,7 +42,7 @@ Use the Agent tool (`subagent_type: general-purpose`) to fan step 1's candidate 
 
 ## The product to pitch
 
-Sergio Bar and Carrozze already run on a shared ordering-system core (sala/table management, kitchen order flow, conto + split-bill, Italian fiscal-receipt bridge in progress) — it isn't formalized into a deployable template yet. Draft product spec and what's still needed before it's pitchable: [Locali & Ordinazioni — Reusable Ordering System Template](https://app.notion.com/p/3cb828450aff81bcb0c1e13082902527). Logged as an open item on both sites in Incidenti e interventi (Tipo: Idea) pending Ash's decision on formalizing it. **This matters for sequencing**: research/staging prospects (Steps 1-2 above) doesn't depend on this being finished, but drafting an actual pitch (Step 3) promises something not yet a real, deployable product — don't imply a timeline or feature set beyond what that spec confirms exists today.
+There is no live product to show right now: the demo sites (Sergio Bar, Carrozze, Zen Recovery, Bella Scarf) were retired 2026-12-05 because none sold. What we can build and how is in `docs/playbooks/locali-ordinazioni-playbook.md`; the reusable ordering-system spec is still in Notion: [Locali & Ordinazioni — Reusable Ordering System Template](https://app.notion.com/p/3cb828450aff81bcb0c1e13082902527). The playbook's lesson is "sell first, build second" — a fast demo after a yes, not a full build before one. **This matters for sequencing**: research/staging prospects (Steps 1-2 above) doesn't depend on this being finished, but drafting an actual pitch (Step 3) promises something not yet a real, deployable product — don't imply a timeline or feature set beyond what that spec confirms exists today.
 
 ## Before sending goes live
 

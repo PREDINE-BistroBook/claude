@@ -21,6 +21,8 @@ CLAUDE.md                          company constitution — read this first
   request-approval/                how every agent stages something for Ash instead of acting alone
   ops-hq-logging/                  how every agent logs to Notion Ops HQ
   short-form-editing-craft/        cut rhythm, comedic timing, why real footage beats forced jokes — used by the two content agents
+docs/playbooks/
+  locali-ordinazioni-playbook.md   how we build a client site (stack, Stripe Connect fee, deploy, lessons) — from the retired Sergio Bar / Carrozze / Zen / Bella Scarf projects
 ```
 
 ## Why four agents are "live" and three aren't
@@ -50,4 +52,4 @@ Note on "event-driven": true push-based triggers (a Gmail push notification, a S
 
 ## Running an agent by hand
 
-Open a session in this repo and say the agent's name — e.g. "run concierge" or "run site-ops, fix the Sergio Bar contrast item."
+Open a session in this repo and say the agent's name — e.g. "run concierge" or "run site-ops".
